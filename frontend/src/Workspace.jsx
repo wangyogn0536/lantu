@@ -6,7 +6,7 @@ import {
 } from '@phosphor-icons/react'
 import {Emblem} from './Brand.jsx'
 import {cost,designChoices,downloadPlan,localDate,resolveProducts} from './plan.js'
-import {projectAppearance} from '../../shared/preview.js'
+import {projectAppearance} from './shared/preview.js'
 import {OverviewImage} from './OverviewImage.jsx'
 import Wiring from './Wiring.jsx'
 

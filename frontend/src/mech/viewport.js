@@ -1,7 +1,7 @@
 import * as T from 'three'
 import {OrbitControls} from 'three/addons/controls/OrbitControls.js'
 import {partMesh,disposeParts} from './geometry.js'
-import {explode,groups,round} from '../../../shared/mech/model.js'
+import {explode,groups,round} from '../shared/mech/model.js'
 
 export async function createViewport(element,events,signal) {
   const canvas=document.createElement('canvas')

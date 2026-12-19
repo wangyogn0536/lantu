@@ -1,13 +1,10 @@
 node_modules/
+frontend/node_modules/
 frontend/dist/
-backend/dist/
 .env
 .env.*
 !.env.example
 frontend/.env.local
-backend/.env.local
 *.log
 .DS_Store
 .blueprint-data/
-frontend/.blueprint-data/
-backend/.blueprint-data/

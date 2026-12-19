@@ -1,5 +1,5 @@
 import {apiURL} from './api.js'
-import {requestsPreview} from '../../shared/previewIntent.js'
+import {requestsPreview} from './shared/previewIntent.js'
 
 // Anonymous v1 plans have no owner. Never assign them to the next person who signs in.
 const historyKey = accountId => 'blueprint.plans.v2.' + accountId

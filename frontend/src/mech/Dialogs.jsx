@@ -1,6 +1,6 @@
 import React,{useEffect,useRef,useState} from 'react'
 import {DownloadSimple,X} from '@phosphor-icons/react'
-import {childrenOf,groups,shapes,shapeSize,validGeometry} from '../../../shared/mech/model.js'
+import {childrenOf,groups,shapes,shapeSize,validGeometry} from '../shared/mech/model.js'
 import {makeDownload} from './export.js'
 
 export function Panel({title,close,children}) {

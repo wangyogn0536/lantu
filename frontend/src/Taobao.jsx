@@ -1,7 +1,7 @@
 import React,{useEffect,useRef,useState} from 'react'
 import {ArrowUpRight,CaretRight,ImageBroken,Storefront,X} from '@phosphor-icons/react'
 import {searchTaobao,taobaoSearch} from './plan.js'
-import {snapshotDate} from '../../shared/taobao.js'
+import {snapshotDate} from './shared/taobao.js'
 
 function ProductPhoto({product,large=false}) {
   const [failed,setFailed]=useState(false)
