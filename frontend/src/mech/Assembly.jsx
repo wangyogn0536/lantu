@@ -4,7 +4,7 @@ import {
   CaretRight,CheckCircle,Circle,Cube,CubeTransparent,CrosshairSimple,Eye,EyeSlash,
   Image,Minus,NotePencil,Plus,SelectionAll,Stack,Tag,WarningCircle,X
 } from '@phosphor-icons/react'
-import {applyLayout,groups,initialLayout,moveParts,validLayout} from './model.js'
+import {applyLayout,groups,initialLayout,moveParts,validLayout} from '../../../shared/mech/model.js'
 import {rebuildAssembly} from '../plan.js'
 import {Panel,CadPanel,PartForm} from './Dialogs.jsx'
 import {partName,partNumber,placeCallouts} from './callouts.js'

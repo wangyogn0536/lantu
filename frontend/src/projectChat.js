@@ -1,6 +1,6 @@
 import {cost,coverRevision,loadPlans,savePlans} from './plan.js'
-import {normalizeAppearance} from './preview.js'
-import {requestsPreview} from './previewIntent.js'
+import {normalizeAppearance} from '../../shared/preview.js'
+import {requestsPreview} from '../../shared/previewIntent.js'
 
 const sections={
   title:'项目名称',summary:'方案摘要',features:'功能与指标',assumptions:'设计假设',architecture:'硬件架构',

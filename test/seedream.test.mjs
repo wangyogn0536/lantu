@@ -1,8 +1,8 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
 import {setImmediate as tick} from 'node:timers/promises'
-import {createCovers} from '../server/covers.mjs'
-import {generateImage,productPrompt,structurePrompt} from '../server/seedream.mjs'
+import {createCovers} from '../backend/server/covers.mjs'
+import {generateImage,productPrompt,structurePrompt} from '../backend/server/seedream.mjs'
 
 const project={
   prompt:'一台桌面打印机',accountId:'private-account',

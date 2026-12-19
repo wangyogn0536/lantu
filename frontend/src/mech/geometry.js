@@ -1,5 +1,5 @@
 import * as T from 'three'
-import {groups} from './model.js'
+import {groups} from '../../../shared/mech/model.js'
 
 export function geometryOf(node) {
   const [x,y,z]=node.size

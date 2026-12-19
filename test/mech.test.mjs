@@ -4,11 +4,11 @@ import {readFileSync} from 'node:fs'
 import init from 'replicad-opencascadejs'
 import {setOC,importSTEP} from 'replicad'
 import {Box3} from 'three'
-import {exportSolid} from '../src/mech/solid.js'
-import {partMesh} from '../src/mech/geometry.js'
-import {initialLayout,explode,applyLayout,moveParts,validLayout,childrenOf} from '../src/mech/model.js'
-import {projectAppearance} from '../src/preview.js'
-import {generate} from '../server/generate.mjs'
+import {exportSolid} from '../frontend/src/mech/solid.js'
+import {partMesh} from '../frontend/src/mech/geometry.js'
+import {initialLayout,explode,applyLayout,moveParts,validLayout,childrenOf} from '../shared/mech/model.js'
+import {projectAppearance} from '../shared/preview.js'
+import {generate} from '../backend/server/generate.mjs'
 
 const plan={title:'迷你 3D 打印机',summary:'打印 120×120×120 mm 小件',structure:['开放机架'],
   parts:['电机','电机','主板','显示屏','热床','型材','光轴','电源'].map(name=>({name,quantity:1}))}

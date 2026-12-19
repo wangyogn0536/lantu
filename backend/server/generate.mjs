@@ -1,8 +1,8 @@
 import { readFile } from 'node:fs/promises'
 import { parseEnv } from 'node:util'
-import {normalizeAppearance} from '../src/preview.js'
-import {requestsPreview} from '../src/previewIntent.js'
-import {applyLayout,validLayout} from '../src/mech/model.js'
+import {normalizeAppearance} from '../../shared/preview.js'
+import {requestsPreview} from '../../shared/previewIntent.js'
+import {applyLayout,validLayout} from '../../shared/mech/model.js'
 
 const endpoint = 'https://api.deepseek.com/chat/completions'
 export const model = 'deepseek-flash'
@@ -35,10 +35,15 @@ export class PlanError extends Error {
 
 export async function readKey(name = 'DEEPSEEK_API_KEY') {
   if (process.env[name]?.trim()) return process.env[name].trim()
-  try {
-    const file = await readFile(new URL('../.env.local', import.meta.url), 'utf8')
-    return parseEnv(file)[name]?.trim()
-  } catch { return null }
+  // Support both the separated backend/.env.local and the previous root file.
+  for (const fileURL of [new URL('../.env.local', import.meta.url), new URL('../../.env.local', import.meta.url)]) {
+    try {
+      const file = await readFile(fileURL, 'utf8')
+      const value = parseEnv(file)[name]?.trim()
+      if (value) return value
+    } catch { /* Try the other local configuration location. */ }
+  }
+  return null
 }
 
 const failures = {

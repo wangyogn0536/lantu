@@ -1,9 +1,9 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
-import {generate} from '../server/generate.mjs'
-import {needsPreview,planChanges,recordReply,resolveProposal,saveConversation} from '../src/projectChat.js'
-import {cost,currentCoverId,formatPlan,loadPlans,savePlans} from '../src/plan.js'
-import {requestsPreview} from '../src/previewIntent.js'
+import {generate} from '../backend/server/generate.mjs'
+import {needsPreview,planChanges,recordReply,resolveProposal,saveConversation} from '../frontend/src/projectChat.js'
+import {cost,currentCoverId,formatPlan,loadPlans,savePlans} from '../frontend/src/plan.js'
+import {requestsPreview} from '../shared/previewIntent.js'
 
 const part={name:'旋钮',model:'A',quantity:1,unitPrice:8,reason:'旋转调光',alternative:'按键'}
 const plan={

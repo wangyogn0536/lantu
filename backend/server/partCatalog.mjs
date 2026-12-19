@@ -3,7 +3,7 @@ import {mkdirSync} from 'node:fs'
 import {join} from 'node:path'
 import {DatabaseSync} from 'node:sqlite'
 import {setTimeout as wait} from 'node:timers/promises'
-import {taobaoProduct} from '../src/taobao.js'
+import {taobaoProduct} from '../../shared/taobao.js'
 import {bestListing,partSpec,productPhoto,publicSearch} from './productSearch.mjs'
 
 // One shared library of public goods, separate from accounts and immutable plans.

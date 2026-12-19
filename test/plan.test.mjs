@@ -1,8 +1,8 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
-import {generate, parsePlan, parseRefinement} from '../server/generate.mjs'
-import {cost,formatPlan,taobaoSearch} from '../src/plan.js'
-import {normalizeAppearance,projectAppearance} from '../src/preview.js'
+import {generate, parsePlan, parseRefinement} from '../backend/server/generate.mjs'
+import {cost,formatPlan,taobaoSearch} from '../frontend/src/plan.js'
+import {normalizeAppearance,projectAppearance} from '../shared/preview.js'
 
 const example = {
   title:'台灯',summary:'亮度可调的阅读灯',assumptions:['桌面使用'],features:['调光'],

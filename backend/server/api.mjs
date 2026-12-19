@@ -3,8 +3,13 @@ import { createAccounts } from './accounts.mjs'
 import { createProjects } from './projects.mjs'
 import { randomUUID } from 'node:crypto'
 
+function corsHeaders(res) {
+  const origin=res.blueprintCorsOrigin
+  return origin ? {'Access-Control-Allow-Origin':origin,'Access-Control-Allow-Credentials':'true','Vary':'Origin'} : {}
+}
+
 function reply(res, code, data, cookie) {
-  const headers = {'Content-Type':'application/json; charset=utf-8','Cache-Control':'no-store','X-Content-Type-Options':'nosniff'}
+  const headers = {'Content-Type':'application/json; charset=utf-8','Cache-Control':'no-store','X-Content-Type-Options':'nosniff',...corsHeaders(res)}
   if (cookie) headers['Set-Cookie'] = cookie
   res.writeHead(code, headers)
   res.end(JSON.stringify(data))
@@ -27,7 +32,8 @@ const requireLogin = res=>reply(res,401,{code:'AUTH_REQUIRED',error:'请登录�
 
 // Tests and embedders get an isolated in-memory library unless Vite injects
 // the persistent local store explicitly.
-export function createApi(run = generate, getKey = readKey, lanHost = null, accounts = createAccounts(), covers, projects = createProjects(':memory:'), searchTaobao, catalog) {
+export function createApi(run = generate, getKey = readKey, lanHost = null, accounts = createAccounts(), covers, projects = createProjects(':memory:'), searchTaobao, catalog, options = {}) {
+  const allowedOrigins = new Set((options.allowedOrigins || []).filter(origin => typeof origin === 'string' && /^https?:\/\//.test(origin)))
   let active = null
   const handler = async function(req,res,next) {
     const path = req.url?.split('?')[0]
@@ -35,13 +41,21 @@ export function createApi(run = generate, getKey = readKey, lanHost = null, acco
     const isProject = Boolean(projectPath)
     if (!routes.has(path) && !isProject) return next()
     const {host,origin} = req.headers
+    const expectedOrigin=(req.socket.encrypted?'https://':'http://') + host
     const allowedHost = lanHost
       ? host === lanHost + ':' + req.socket.localPort
       : /^(127\.0\.0\.1|localhost)(:\d+)?$/.test(host)
-    if (!allowedHost ||
-        (origin && origin !== (req.socket.encrypted?'https://':'http://') + host) ||
-        (req.headers['sec-fetch-site'] && !['same-origin','none'].includes(req.headers['sec-fetch-site']))) {
+    const crossOrigin=Boolean(origin && origin!==expectedOrigin)
+    const allowedCrossOrigin=!crossOrigin || allowedOrigins.has(origin)
+    const fetchSite=req.headers['sec-fetch-site']
+    const allowedFetchSite=!fetchSite || ['same-origin','none'].includes(fetchSite) || allowedOrigins.has(origin)
+    res.blueprintCorsOrigin=allowedOrigins.has(origin) ? origin : null
+    if (!allowedHost || !allowedCrossOrigin || !allowedFetchSite) {
       return reply(res,403,{error:'仅允许从当前蓝图页面发起请求。'})
+    }
+    if (req.method==='OPTIONS' && res.blueprintCorsOrigin) {
+      res.writeHead(204,{...corsHeaders(res),'Access-Control-Allow-Methods':'GET,POST,PATCH,PUT,OPTIONS','Access-Control-Allow-Headers':'Content-Type','Access-Control-Max-Age':'600'})
+      return res.end()
     }
     const session = path === '/api/auth/session'
     const cover = path === '/api/cover'
@@ -77,7 +91,7 @@ export function createApi(run = generate, getKey = readKey, lanHost = null, acco
         const id=new URL(req.url,'http://localhost').searchParams.get('id')
         const row=/^[a-f0-9]{64}$/.test(id) && catalog?.image(id)
         if (!row) return reply(res,404,{error:'未找到商品图。'})
-        res.writeHead(200,{'Content-Type':row.mime,'Cache-Control':'private, max-age=86400',
+        res.writeHead(200,{...corsHeaders(res),'Content-Type':row.mime,'Cache-Control':'private, max-age=86400',
           'X-Content-Type-Options':'nosniff','Cross-Origin-Resource-Policy':'same-origin'})
         return res.end(row.image)
       }
@@ -136,7 +150,7 @@ export function createApi(run = generate, getKey = readKey, lanHost = null, acco
         const result = covers.lookup(user.id,id,view,source)
         const {status,jpeg,error} = result
         if (jpeg) {
-          res.writeHead(200,{'Content-Type':'image/jpeg','Cache-Control':'private, no-store',
+          res.writeHead(200,{...corsHeaders(res),'Content-Type':'image/jpeg','Cache-Control':'private, no-store',
             'X-Content-Type-Options':'nosniff','Cross-Origin-Resource-Policy':'same-origin',
             'X-Blueprint-Source':result.source})
           return res.end(jpeg)

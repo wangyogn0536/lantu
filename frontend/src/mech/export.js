@@ -1,4 +1,4 @@
-import {groups} from './model.js'
+import {groups} from '../../../shared/mech/model.js'
 
 export async function makeDownload(nodes,format,signal) {
   if(format==='glb')return (await import('./geometry.js')).exportGLB(nodes)

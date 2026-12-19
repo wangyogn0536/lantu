@@ -1,12 +1,14 @@
 import React, {useEffect,useRef,useState} from 'react'
 import {Eye,EyeSlash,X} from '@phosphor-icons/react'
 import {Emblem,Wordmark} from './Brand.jsx'
+import {apiURL} from './api.js'
 
 export async function accountRequest(action, credentials, signal) {
   const session = action === 'session'
   let response
   try {
-    response = await fetch('/api/auth/'+action,{
+    response = await fetch(apiURL('/api/auth/'+action),{
+      credentials:'include',
       method:session ? 'GET' : 'POST', signal,
       headers:session ? {} : {'Content-Type':'application/json'},
       body:session ? undefined : JSON.stringify(credentials ?? {})

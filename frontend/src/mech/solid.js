@@ -1,5 +1,5 @@
 import {makeBox,makeCylinder,makeSphere,makeCompound,exportSTEP} from 'replicad'
-import {validGeometry} from './model.js'
+import {validGeometry} from '../../../shared/mech/model.js'
 
 // Build independent solids from the same primitives and transforms used in the viewport.
 // The estimate is an envelope, not a vendor part including holes and manufacturing fits.

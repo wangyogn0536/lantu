@@ -1,7 +1,7 @@
 import React,{useMemo,useState} from 'react'
 import {ArrowUpRight,MagnifyingGlass,SlidersHorizontal} from '@phosphor-icons/react'
 import {cost,taobaoSearch} from './plan.js'
-import {taobaoProduct} from './taobao.js'
+import {taobaoProduct} from '../../shared/taobao.js'
 import {ProductDialog,ProductQuote,ProductThumb} from './Taobao.jsx'
 
 export default function Parts({items,products,category,children}) {

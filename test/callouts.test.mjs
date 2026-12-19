@@ -1,8 +1,8 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
-import {partName,partNumber,placeCallouts} from '../src/mech/callouts.js'
-import {initialLayout} from '../src/mech/model.js'
-import {normalizeAppearance} from '../src/preview.js'
+import {partName,partNumber,placeCallouts} from '../frontend/src/mech/callouts.js'
+import {initialLayout} from '../shared/mech/model.js'
+import {normalizeAppearance} from '../shared/preview.js'
 
 test('中文标注和装配树同名，同名部件用稳定序号区分，英文型号保留并补充中文',()=>{
   assert.equal(partName({name:'左侧升降电机',category:'执行器'}),'左侧升降电机')

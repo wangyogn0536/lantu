@@ -3,7 +3,7 @@ import assert from 'node:assert/strict'
 import {mkdtempSync, rmSync} from 'node:fs'
 import {tmpdir} from 'node:os'
 import {join} from 'node:path'
-import {createProjects} from '../server/projects.mjs'
+import {createProjects} from '../backend/server/projects.mjs'
 
 function sample(id='local-project-1') {
   return {id,createdAt:1,prompt:'做一盏台灯',plan:{title:'台灯',summary:'可调光',parts:[],wiring:[],features:[],structure:[]}}

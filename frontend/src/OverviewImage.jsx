@@ -2,6 +2,7 @@ import React, {useEffect,useRef,useState} from 'react'
 import {ArrowClockwise,CaretLeft,CaretRight,CircleNotch,DownloadSimple,Image,MagnifyingGlassMinus,MagnifyingGlassPlus,X} from '@phosphor-icons/react'
 import DesignPreview from './DesignPreview.jsx'
 import {coverRevision,coverURL,currentCoverId,requestCover} from './plan.js'
+import {apiURL} from './api.js'
 import './previewImages.css'
 
 // Mounted for the lifetime of the project, not the currently selected tab.
@@ -19,7 +20,7 @@ export function useProjectImage(project,accountId,url,coverError) {
     let timer,src
     async function check() {
       try {
-        const response=await fetch(url,{signal,cache:'no-store'})
+        const response=await fetch(apiURL(url),{credentials:'include',signal,cache:'no-store'})
         if (response.ok && response.headers.get('content-type')==='image/jpeg') {
           const blob=await response.blob()
           if (signal.aborted) return
@@ -89,7 +90,7 @@ export function useCover(project,accountId) {
   useEffect(()=>{
     if (!root || !revision) {setHistory(null);return}
     const controller=new AbortController()
-    fetch(coverURL(root)+'&versions=1',{signal:controller.signal,cache:'no-store'})
+    fetch(apiURL(coverURL(root)+'&versions=1'),{credentials:'include',signal:controller.signal,cache:'no-store'})
       .then(r=>r.ok?r.json():null)
       .then(data=>{
         if (!controller.signal.aborted && Array.isArray(data?.versions)) {

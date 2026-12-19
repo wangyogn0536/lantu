@@ -3,8 +3,8 @@ import assert from 'node:assert/strict'
 import {mkdtempSync,rmSync} from 'node:fs'
 import {tmpdir} from 'node:os'
 import {join} from 'node:path'
-import {createPartCatalog} from '../server/partCatalog.mjs'
-import {bestListing,parseListings,partSpec,productPhoto,publicSearch} from '../server/productSearch.mjs'
+import {createPartCatalog} from '../backend/server/partCatalog.mjs'
+import {bestListing,parseListings,partSpec,productPhoto,publicSearch} from '../backend/server/productSearch.mjs'
 
 const pir=Object.freeze({name:'人体红外感应模块',model:'HC-SR501 PIR 模块（3–5V，可调延时）',reason:'不上传',quantity:3,unitPrice:21})
 const led={name:'灯罩',model:'定制外壳'}

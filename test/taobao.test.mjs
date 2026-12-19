@@ -1,10 +1,10 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
 import {readFileSync} from 'node:fs'
-import {taobaoProduct,snapshotDate} from '../src/taobao.js'
-import catalog from '../src/taobaoCatalog.json' with {type:'json'}
-import {cost,searchTaobao} from '../src/plan.js'
-import {createTaobaoSearch} from '../server/taobao.mjs'
+import {taobaoProduct,snapshotDate} from '../shared/taobao.js'
+import catalog from '../shared/taobaoCatalog.json' with {type:'json'}
+import {cost,searchTaobao} from '../frontend/src/plan.js'
+import {createTaobaoSearch} from '../backend/server/taobao.mjs'
 
 test('展示样本保留同一商品的图、标价、店铺和收录页，离线图完整',()=>{
   assert.match(snapshotDate,/^\d{4}-\d{2}-\d{2}$/)
@@ -14,7 +14,7 @@ test('展示样本保留同一商品的图、标价、店铺和收录页，离�
     assert.ok(item.image.startsWith('/taobao/'+id+'.'))
     assert.equal(new URL(item.originalImage).origin,'https://img.alicdn.com')
     assert.equal(new URL(item.source).protocol,'https:')
-    const bytes=readFileSync(new URL('../public'+item.image,import.meta.url))
+    const bytes=readFileSync(new URL('../frontend/public'+item.image,import.meta.url))
     assert.ok(bytes.length>1000 && (bytes[0]===255 || bytes[0]===137 || bytes.toString('ascii',8,12)==='WEBP'),id)
   }
 })

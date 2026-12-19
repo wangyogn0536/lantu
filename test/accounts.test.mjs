@@ -2,11 +2,11 @@ import test from 'node:test'
 import assert from 'node:assert/strict'
 import {EventEmitter} from 'node:events'
 import {Readable} from 'node:stream'
-import {createAccounts} from '../server/accounts.mjs'
-import {createApi} from '../server/api.mjs'
-import {createCovers} from '../server/covers.mjs'
-import {generate} from '../server/generate.mjs'
-import {loadPlans,savePlans} from '../src/plan.js'
+import {createAccounts} from '../backend/server/accounts.mjs'
+import {createApi} from '../backend/server/api.mjs'
+import {createCovers} from '../backend/server/covers.mjs'
+import {generate} from '../backend/server/generate.mjs'
+import {loadPlans,savePlans} from '../frontend/src/plan.js'
 
 const user = {username:'蓝图Maker',password:'testing-only-123'}
 

@@ -1,4 +1,5 @@
-import {requestsPreview} from './previewIntent.js'
+import {apiURL} from './api.js'
+import {requestsPreview} from '../../shared/previewIntent.js'
 
 // Anonymous v1 plans have no owner. Never assign them to the next person who signs in.
 const historyKey = accountId => 'blueprint.plans.v2.' + accountId
@@ -23,7 +24,7 @@ export function savePlans(accountId, items) {
 async function projectRequest(path, method='GET', body, signal) {
   let response
   try {
-    response = await fetch(path, {method, headers: body === undefined ? {} : {'Content-Type':'application/json'}, body: body === undefined ? undefined : JSON.stringify(body), signal})
+    response = await fetch(apiURL(path), {credentials:'include', method, headers: body === undefined ? {} : {'Content-Type':'application/json'}, body: body === undefined ? undefined : JSON.stringify(body), signal})
   } catch {
     throw new Error('无法连接本地项目库，请检查蓝图服务是否已启动。')
   }
@@ -91,7 +92,8 @@ export async function restoreServerProject(id, revision, signal) {
 async function postDesign(path, body, signal) {
   let response
   try {
-    response = await fetch(path, {
+    response = await fetch(apiURL(path), {
+      credentials:'include',
       method: 'POST', headers: {'Content-Type':'application/json'},
       body: JSON.stringify(body), signal
     })
@@ -164,7 +166,7 @@ export function coverURL(id,view='cover',source='') {
     params.set('view',view)
     params.set('source',source)
   }
-  return '/api/cover?'+params
+  return apiURL('/api/cover?'+params)
 }
 
 export function coverRevision(project) {
