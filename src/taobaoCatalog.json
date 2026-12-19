@@ -1,0 +1,528 @@
+{
+  "date": "2026-12-18",
+  "products": {
+    "esp32-c3-mini-1": {
+      "title": "ESP32-C3-MINI-1-N4 ESP32-C3-MINI-1-H4 ESP32-C3-MINI-1U-N4/H4",
+      "shop": "深圳市优乐网讯企业店",
+      "price": 10.5,
+      "info": "多规格",
+      "image": "/taobao/esp32-c3-mini-1.jpg",
+      "originalImage": "https://img.alicdn.com/bao/uploaded/i1/2646147086/O1CN01Z2DnZj22DRfOwalKW_!!2646147086.jpg_500x500q90",
+      "source": "https://tao.hooos.com/goods_5zynrOYSxtywWdqk7js702CMtV-4RDrrQF9WKvoXRZUY.html"
+    },
+    "stm32g030f6p6": {
+      "title": "原装STM32G030F6P6TR TSSOP-20 ARM Cortex-M0+ 32位微控制器-MCU",
+      "shop": "深圳市优信电子科技有限公司",
+      "price": 6.76,
+      "image": "/taobao/stm32g030f6p6.webp",
+      "originalImage": "https://img.alicdn.com/bao/uploaded/i4/2658592015/O1CN01vr6HTW1Qkv8wtzuKb_!!2658592015.jpg_300x300q90.jpg",
+      "source": "https://tao.hvcis.com/goods-8NJOnA7Unt9NM4KNM2HggvHbt8-DokRR8IPRAOdWQAh6.html"
+    },
+    "usb-c-16p": {
+      "title": "全铜 Type-C 3.1插座 16P沉板1.6/0.8 USB-3.1母座数据接口",
+      "shop": "深圳市优信电子科技有限公司",
+      "price": 0.4,
+      "info": "多规格",
+      "image": "/taobao/usb-c-16p.jpg",
+      "originalImage": "https://img.alicdn.com/bao/uploaded/i3/2658592015/O1CN01pyisJB1QkvA1qkWG9_!!2658592015.jpg_500x500q90",
+      "source": "https://tao.hooos.com/goods_mQR9R4wIktJ7oprJPPczzGcot3-RWRNNzu2jnjb9KNSp.html"
+    },
+    "resistor-0603": {
+      "title": "0603贴片电阻系列精度1% 1K1.2K2.2K3.3K4.7K5.1K6.8K10K100K1M",
+      "shop": "深圳市优信电子科技有限公司",
+      "price": 1.13,
+      "info": "50 只装 · 多规格",
+      "image": "/taobao/resistor-0603.jpg",
+      "originalImage": "https://img.alicdn.com/bao/uploaded/i4/2658592015/O1CN01tvD2QG1Qkv68bxMTT_!!2658592015.jpg_500x500q90",
+      "source": "https://tao.hooos.com/goods_XXydVgdFGtXa5zk9A2FVVOSBtg-8ZkvvmFYBVbjkAbt6.html"
+    },
+    "pptc-1a": {
+      "title": "PPTC 1A 0805贴片自恢复保险丝 SMD 5V 6V 12V 16V正品1000MA",
+      "shop": "浮云积瑞雪",
+      "price": 4.02,
+      "info": "多规格",
+      "image": "/taobao/pptc-1a.jpg",
+      "originalImage": "https://img.alicdn.com/bao/uploaded/i4/2215860277222/O1CN019Px9Ov23DjO48Y90j_!!2215860277222-0-third_party_goods_pic.jpg_500x500q90",
+      "source": "https://tao.hooos.com/goods_G9QpnkaF8tYk7W5Oz5TYY5fQtJ-yz622os6vaqPWmJC4.html"
+    },
+    "pptc-500ma": {
+      "title": "(20个)0.5A 6V 500mA 0805贴片自恢复保险丝 PPTC快断型保险管",
+      "shop": "春风千里柔",
+      "price": 8.56,
+      "info": "20 只装",
+      "image": "/taobao/pptc-500ma.jpg",
+      "originalImage": "https://img.alicdn.com/bao/uploaded/i1/2218538534290/O1CN017Oho3r1hYs7ffbcKK_!!2218538534290.jpg_500x500q90",
+      "source": "https://tao.hooos.com/goods_3pzwKqpUAtYeAKKagYi0xMU9tJ-A7AqqefKXq3aJbGsQ.html"
+    },
+    "usblc6": {
+      "title": "原装正品 UMW USBLC6-2SC6 SOT-23-6低电容2线ESD静电保护芯片",
+      "shop": "深圳市优信电子科技有限公司",
+      "price": 0.21,
+      "image": "/taobao/usblc6.jpg",
+      "originalImage": "https://img.alicdn.com/bao/uploaded/i1/2658592015/O1CN01vSPl4b1Qkum0cjvxv_!!2658592015.jpg_500x500q90",
+      "source": "https://tao.hooos.com/goods_3KjqZY4cAtYe5jP74zu004S9tJ-VeR99wckkW06zyVSg.html"
+    },
+    "pt4115": {
+      "title": "PT4115 PT4115E89E SOT-89-5 led驱动芯片全新【10只】",
+      "shop": "深圳市允易达电子商行",
+      "price": 2.5,
+      "info": "10 只装",
+      "image": "/taobao/pt4115.jpg",
+      "originalImage": "https://img.alicdn.com/bao/uploaded/i4/399918555/O1CN01p1oZWN2D4EwgumaWw_!!399918555.jpg_500x500q90",
+      "source": "https://tao.hooos.com/goods_BZ9rz3Rs6t85Qa3PG7uprWurte-nMYPPWFVoooXNoU3.html"
+    },
+    "inductor-22uh": {
+      "title": "贴片 0420丝印 220 22uh 1A一体成型微型屏蔽功率电感 4*4*2MM",
+      "shop": "科升电子一站式配单",
+      "price": 0.45,
+      "image": "/taobao/inductor-22uh.jpg",
+      "originalImage": "https://img.alicdn.com/bao/uploaded/i3/1684802459/O1CN01sIwcKV1U2GfxtOu4m_!!0-item_pic.jpg_500x500q90",
+      "source": "https://tao.hooos.com/goods_RxJrRngUZtjJwDD6dVsrrBCMt6-jdZqqnCX0VBxo7ZCK.html"
+    },
+    "led-2835-warm": {
+      "title": "LED SMD 2835高亮白色 0.2W灯珠 2700-12000K 1K=13元整盘",
+      "shop": "煜芯源电子",
+      "price": 13,
+      "info": "千只装",
+      "image": "/taobao/led-2835-warm.jpg",
+      "originalImage": "https://img.alicdn.com/bao/uploaded/i4/1097043686/O1CN01c22WvT1d6EjOVYwCt_!!1097043686.jpg_500x500q90",
+      "source": "https://tao.hooos.com/goods_ggGn2A2t3t2OBrjv4xHo7PTatr-rkOPPMuM8RNGxwMTk.html"
+    },
+    "led-2835-white": {
+      "title": "2835白色LED贴片灯珠0.2W白灯6500K正白超高亮白光60MA纯白Ra80",
+      "shop": "发光二极管LED工厂",
+      "price": 1,
+      "image": "/taobao/led-2835-white.jpg",
+      "originalImage": "https://img.alicdn.com/bao/uploaded/i1/2045685684/O1CN01ZNakXC1rrKBfx3uUl_!!2045685684.jpg_500x500q90",
+      "source": "https://tao.hooos.com/goods_Q606AZfQtB0V3zGYnfXyPcatQ-p3j775cRwapqpoBIq4.html"
+    },
+    "ttp223": {
+      "title": "原装正品 TTP223-BA6-TD SOT-23-6内置LDO抗干扰单键触摸芯片",
+      "shop": "正芯联顺",
+      "price": 0.4,
+      "image": "/taobao/ttp223.jpg",
+      "originalImage": "https://img.alicdn.com/bao/uploaded/i2/2944042718/O1CN01plUCht1Vwte9dC64I_!!2944042718.jpg_500x500q90",
+      "source": "https://tao.hooos.com/goods_2evw5m0HotgVbx093NUaYViDtD-0Rakk7F5daO3Ky9cn6.html"
+    },
+    "ntc-10k": {
+      "title": "NTC热敏电阻KNTC0603/10KF3950 KUU 0603 10kΩ±1% 100mW(20只)",
+      "shop": "佳信源电子",
+      "price": 3,
+      "info": "20 只装",
+      "image": "/taobao/ntc-10k.png",
+      "originalImage": "https://img.alicdn.com/bao/uploaded/i4/843796458/O1CN01pnOTx6cIobF2BxHU_!!843796458.png_500x500q90",
+      "source": "https://tao.hooos.com/goods_MmWzeKGIKtXeOAmMpZiVX7IQtA-QAnppRS9kzyR27PHb.html"
+    },
+    "led-0603": {
+      "title": "贴片LED灯 0603绿灯翠绿色翠绿灯贴片发光二极管 1608/Green",
+      "shop": "创星芯元器件配套中心",
+      "price": 2.5,
+      "image": "/taobao/led-0603.jpg",
+      "originalImage": "https://img.alicdn.com/bao/uploaded/i4/3340577797/O1CN01HRuZ5N27T4cXrpOmn_!!3340577797.jpg_500x500q90",
+      "source": "https://tao.hooos.com/goods_zVx9BW0UetaV0kdY39IvvjHdt4-mOZQQNuWVp98rDJc8.html"
+    },
+    "capacitor-0805": {
+      "title": "贴片电容 CL21A106KOQNNNE三星 0805 10uF 16V X5R±10%(20只)",
+      "shop": "佳信源电子",
+      "price": 3,
+      "info": "20 只装",
+      "image": "/taobao/capacitor-0805.png",
+      "originalImage": "https://img.alicdn.com/bao/uploaded/i4/843796458/O1CN01pIUpqG1xZos1ba6dy_!!843796458.png_500x500q90",
+      "source": "https://tao.hooos.com/goods_2QVG4xaSotgVbxMXq3IaYMiDtD-NeRBBocnG3p9V9Vuyj.html"
+    },
+    "usb-a-c": {
+      "title": "type-c数据线1米适用小米OPPO充电线安卓手机USB数据线 2A充电",
+      "shop": "欣薇电子企业店",
+      "price": 0.9,
+      "image": "/taobao/usb-a-c.jpg",
+      "originalImage": "https://img.alicdn.com/bao/uploaded/i1/2696029303/O1CN01JuJwaY2IapJ5ZqodZ_!!2696029303.jpg_500x500q90",
+      "source": "https://tao.hooos.com/goods_Ro7ey08sZtjJwDDOyqfrXnHMt6-RWRNNzu25zANmBXIg.html"
+    },
+    "usb-5v": {
+      "title": "5v1a2a充电头蓝牙耳机音响摄像头手机充电器usb电源适配器慢充适用苹果安卓智能门锁10W瓦小功率产品通用插头",
+      "shop": "淘小美数码店",
+      "price": 4.9,
+      "info": "多规格",
+      "image": "/taobao/usb-5v.jpg",
+      "originalImage": "https://img.alicdn.com/bao/uploaded/i2/2214565030149/O1CN01IALbmu1CyI8On6LS7_!!2214565030149.jpg_500x500q90",
+      "source": "https://tao.hooos.com/goods_q33Z3RrC2t4O2VV0QXcggNiWt0-d8ZBBDF0z0br5O9ce.html"
+    },
+    "m2-screws": {
+      "title": "M2M3M4M5M6mm 304不锈钢圆头自攻螺丝盘头十字木螺丝钉小圆头螺丝",
+      "shop": "上海东胜不锈钢",
+      "price": 3.3,
+      "info": "多规格",
+      "image": "/taobao/m2-screws.jpg",
+      "originalImage": "https://img.alicdn.com/bao/uploaded/i3/2480089069/O1CN014f3Zfo2GrekXAdjIU_!!2480089069.jpg_500x500q90",
+      "source": "https://tao.hooos.com/goods_Q5zzwJrtQtB0V33rV5SXy9TatQ-0Rakk7FB50dZ5wQij.html"
+    },
+    "thermal-pad": {
+      "title": "高导热硅胶片厚0.5mm1mm2mm3 CPU6W显存散热硅胶垫硅脂高导热系数",
+      "shop": "广州市运义电子",
+      "price": 4.3,
+      "info": "多规格",
+      "image": "/taobao/thermal-pad.jpg",
+      "originalImage": "https://img.alicdn.com/bao/uploaded/i3/2053498638/O1CN015VHyFW2DgFlpSevoy_!!2053498638.jpg_500x500q90",
+      "source": "https://tao.hooos.com/goods_mPdr7m7fktJ7oppgGOuzzYtot3-BmWKKNHgDJA7dgnH0.html"
+    },
+    "oled-13": {
+      "title": "1.3英寸OLED显示屏模块 12864液晶屏 4/6/7/8针 IIC/SPI可爱橙",
+      "shop": "深圳市可爱橙科技有限公司",
+      "price": 6.8,
+      "info": "多规格",
+      "image": "/taobao/oled-13.jpg",
+      "originalImage": "https://img.alicdn.com/bao/uploaded/i4/2212480556289/O1CN016tl7Nq1wKPzzYWCdi_!!2212480556289.jpg_500x500q90",
+      "source": "https://tao.hooos.com/goods_OmOaMpKSzt6n5RyV2oHN47hMtJ-zzQnnasoJzgQgKdTO.html"
+    },
+    "ams1117": {
+      "title": "AMS1117-1.2 1.8 2.5 3.3 5.0V ADJ SOT-223稳压电源芯片降压IC",
+      "shop": "深圳市优信电子科技有限公司",
+      "price": 0.57,
+      "info": "多规格",
+      "image": "/taobao/ams1117.jpg",
+      "originalImage": "https://img.alicdn.com/bao/uploaded/i1/2658592015/O1CN01Mrqqhb1QkuuECr8zh_!!2658592015.jpg_500x500q90",
+      "source": "https://tao.hooos.com/goods_K3oK8bPH3toVX96P8OtmmPtJtW-0Rakk7FNO7nrzVqtx.html"
+    },
+    "tact-switch": {
+      "title": "台键轻触开关6*6*3.3~7高IP67级4脚防水贴片按键6x6微动耐高温",
+      "shop": "温州台键电子有限公司",
+      "price": 0.24,
+      "info": "多规格",
+      "image": "/taobao/tact-switch.jpg",
+      "originalImage": "https://img.alicdn.com/bao/uploaded/i1/2208420823517/O1CN01z60DRp1bqq19hm3MJ_!!2208420823517.jpg_500x500q90",
+      "source": "https://tao.hooos.com/goods_9KMz5G9cBtODvpnD8bI23nCQt6-wzQnnOsQmA6oWg4Tye.html"
+    },
+    "esp32-c3-supermini": {
+      "title": "ESP32-C3开发板 ESP32 SuperMini开发板 ESP32开发板 wifi蓝牙",
+      "shop": "无名科技NologoTech",
+      "price": 13.8,
+      "image": "/taobao/esp32-c3-supermini.jpg",
+      "originalImage": "https://img.alicdn.com/bao/uploaded/i1/3009214883/O1CN01gUodhL1lwT3H82U0y_!!3009214883.jpg_500x500q90",
+      "source": "https://tao.hooos.com/goods_QpqJGJAiQtB0VOxjJ6CXynsatQ-VeR99wckjgRG3nPSn.html"
+    },
+    "esp32-s3-n16r8": {
+      "title": "小智ESP32-S3-N16R8物联网开发板ESP32-S3核心板N16R8蓝牙开发板",
+      "shop": "佳之派电子科技",
+      "price": 37.8,
+      "image": "/taobao/esp32-s3-n16r8.jpg",
+      "originalImage": "https://img.alicdn.com/bao/uploaded/i1/2574805055/O1CN01YZRmQU1nDF9fjcfKn_!!2574805055.jpg_500x500q90",
+      "source": "https://tao.hooos.com/goods_9RjkqA6uBtODvpVa8au23oiQt6-rkOPPMuMxRpK77mFX.html"
+    },
+    "oled-096": {
+      "title": "经典款0.96英寸OLED显示屏模块 4678针IIC/SPI12864SSD1306可爱橙",
+      "shop": "深圳市可爱橙科技有限公司",
+      "price": 6.3,
+      "info": "多规格",
+      "image": "/taobao/oled-096.jpg",
+      "originalImage": "https://img.alicdn.com/bao/uploaded/i2/2212480556289/O1CN016iYQI21wKPzHJ4iRV_!!2212480556289.jpg_500x500q90",
+      "source": "https://tao.hooos.com/goods_7Znnzv7h4t53RkyA3zSnnbSMtV-NeRBBocnWbGRg8xSK.html"
+    },
+    "dht11": {
+      "title": "DHT11数字温湿度传感器模块检测环境温湿度感应探头模块带杜邦线",
+      "shop": "深圳市优信电子科技有限公司",
+      "price": 2.35,
+      "image": "/taobao/dht11.jpg",
+      "originalImage": "https://img.alicdn.com/bao/uploaded/i4/2658592015/O1CN01l6ZAdD1QkvB2dyabB_!!2658592015.jpg_500x500q90",
+      "source": "https://tao.hooos.com/goods_A4n0bbGczt4X9BGbX6CmmpCvtn-ZWRNNbuR28JQqAwiR.html"
+    },
+    "sht3x": {
+      "title": "SHT30 SHT31 SHT35温湿度传感器模块 I2C通讯数字型DIS宽电压",
+      "shop": "勇泰发电子",
+      "price": 6.45,
+      "info": "多规格",
+      "image": "/taobao/sht3x.jpg",
+      "originalImage": "https://img.alicdn.com/bao/uploaded/i3/833400553/O1CN01NxW3oB1FxJsors1P4_!!833400553.jpg_500x500q90",
+      "source": "https://tao.hooos.com/goods_kqwJxNvsYtaYDodr79HGG4SPtJ-XNReeAC0KZAPoWkfW.html"
+    },
+    "aht20": {
+      "title": "AHT20温湿度传感器模块高精度湿度传感器探头 DHT11升级款I2C",
+      "shop": "勇泰发电子",
+      "price": 2.88,
+      "image": "/taobao/aht20.jpg",
+      "originalImage": "https://img.alicdn.com/bao/uploaded/i1/833400553/O1CN01fPG7Qs1FxJv8CDTH1_!!833400553.jpg_500x500q90",
+      "source": "https://tao.hooos.com/goods_D6KAPQgcDt5Q8WZ7kNcQqmhjtn-nMYPPWFx6nxnw8yIzN.html"
+    },
+    "aht20-bmp280": {
+      "title": "AHT20+BMP280温湿度气压传感器模块高精度数字温度湿度",
+      "shop": "深圳市优信电子科技有限公司",
+      "price": 4.38,
+      "image": "/taobao/aht20-bmp280.jpg",
+      "originalImage": "https://img.alicdn.com/bao/uploaded/i1/2658592015/O1CN01MVqnaM1Qkv93TDzE1_!!2658592015.jpg_500x500q90",
+      "source": "https://tao.hooos.com/goods_Km7wdp7f3toVxwQeOXFmzJCJtW-2RmPPyFMgWKD0Q3hg.html"
+    },
+    "dupont": {
+      "title": "杜邦线母对母/公对母/公对公 10/20/30CM 40P彩色杜邦线",
+      "shop": "深圳市育松创达电子有限公司电子元件模块电子元器件",
+      "price": 1.3,
+      "info": "40 根 · 多规格",
+      "image": "/taobao/dupont.png",
+      "originalImage": "https://img.alicdn.com/bao/uploaded/i4/2928723973/TB2uf_zgHplpuFjSspiXXcdfFXa_!!2928723973.png_500x500q90",
+      "source": "https://tao.hooos.com/goods_7QGMxBNS4t53RkyRpnInnpsMtV-63XvvVcvQJM8yZeIW.html"
+    },
+    "nano": {
+      "title": "For-Arduino nano V3.0 ATMEGA328P单片机 CH340驱动 typec接口",
+      "shop": "Hello STEM品牌店",
+      "price": 4,
+      "image": "/taobao/nano.jpg",
+      "originalImage": "https://img.alicdn.com/bao/uploaded/i3/2214453506772/O1CN01sWAals1ztdIixJwHQ_!!2214453506772.jpg_500x500q90",
+      "source": "https://tao.hooos.com/goods_ma3OYnMTktJ7opj280fzAofot3-XNReeAC0Ax4Wo8phm.html"
+    },
+    "breadboard": {
+      "title": "优质面包板 400孔红蓝线迷你小面包板实验板长8.5CM宽5.5CM",
+      "shop": "深圳市育松创达电子有限公司电子元件模块电子元器件",
+      "price": 1.35,
+      "image": "/taobao/breadboard.jpg",
+      "originalImage": "https://img.alicdn.com/bao/uploaded/i4/2928723973/O1CN01BVIaLW1fDg92WKhEu_!!2928723973.jpg_500x500q90",
+      "source": "https://tao.hooos.com/goods_jGBYYr3F0tJ72zKjwPTBKqTJte-bWZ332uBj2qmWJ7HW.html"
+    },
+    "sg90": {
+      "title": "SG90 9g舵机固定翼航模遥控飞机 9克马达航模",
+      "shop": "深圳市育松电子元器件模块工具",
+      "price": 4.99,
+      "image": "/taobao/sg90.jpg",
+      "originalImage": "https://img.alicdn.com/bao/uploaded/i2/44390641/TB2SmUfiH4npuFjSZFmXXXl4FXa_!!44390641.jpg_500x500q90",
+      "source": "https://tao.hooos.com/goods_4Z6rybMtgtNRya6akPcwQKiNtg-WkRwwpuNgZx6mjzuD.html"
+    },
+    "mg996r": {
+      "title": "MG995/996R金属齿轮数字舵机固定翼遥控飞机航模机器人机械臂舵机",
+      "shop": "深圳市优信电子科技有限公司",
+      "price": 15.22,
+      "info": "多规格",
+      "image": "/taobao/mg996r.jpg",
+      "originalImage": "https://img.alicdn.com/bao/uploaded/i2/2658592015/O1CN01w7TJs61QkvC2FKHFm_!!2658592015.jpg_500x500q90",
+      "source": "https://tao.hooos.com/goods_0kQX43Bt7t8bO4GGjvu00eT2t6-qKZqqrSX67Qgvm6tB.html"
+    },
+    "28byj-48": {
+      "title": "5V步进电机 4相 5线步进电机全新步进电机/减速电机28BYJ-48-5V",
+      "shop": "深圳市育松创达电子有限公司电子元件模块电子元器件",
+      "price": 3.25,
+      "image": "/taobao/28byj-48.jpg",
+      "originalImage": "https://img.alicdn.com/bao/uploaded/i3/2928723973/O1CN01OiqMPs1fDg93PihcR_!!2928723973.jpg_500x500q90",
+      "source": "https://tao.hooos.com/goods_9xQzNzjsBtODvJdRQ2C22afQt6-k5v00Gfg33vOM5KTk.html"
+    },
+    "ec11": {
+      "title": "EC11贴片编码器 10/12/15mm旋转编码器/数字电位器带开关20脉冲",
+      "shop": "宏鑫达科技",
+      "price": 1.25,
+      "info": "多规格",
+      "image": "/taobao/ec11.jpg",
+      "originalImage": "https://img.alicdn.com/bao/uploaded/i2/1614244730/O1CN01APnJdNcecBF1chua_!!1614244730.jpg_500x500q90",
+      "source": "https://tao.hooos.com/goods_bdK4e6NTgtoRq0xjBgSyykUQt6-bWZ332uGVgdQrD5FZ.html"
+    },
+    "ec11-module": {
+      "title": "EC11编码器模块带旋钮帽 360度编码器模块电位器数字脉冲输出",
+      "shop": "深圳市优信电子科技有限公司",
+      "price": 4.15,
+      "image": "/taobao/ec11-module.jpg",
+      "originalImage": "https://img.alicdn.com/bao/uploaded/i3/2658592015/O1CN01Z4h6U91Qkv90eoGZX_!!2658592015.jpg_500x500q90",
+      "source": "https://tao.hooos.com/goods_ye0NKXjcRt2K8eJ4nVSooXSvtA-2RmPPyFMAZQD2Opuv.html"
+    },
+    "soil": {
+      "title": "电容式土壤湿度传感器不易腐蚀宽电压工作送线",
+      "shop": "深圳市育松创达电子有限公司电子元件模块电子元器件",
+      "price": 2.1,
+      "image": "/taobao/soil.jpg",
+      "originalImage": "https://img.alicdn.com/bao/uploaded/i1/2928723973/O1CN01K5fpOc1fDg8tRJ0ny_!!2928723973.jpg_500x500q90",
+      "source": "https://tao.hooos.com/goods_QxKXNxdFQtB0VMA2eJtXXKhatQ-JRMPPdFM8zBP3NaS0.html"
+    },
+    "pump": {
+      "title": "USB直流小水泵微型迷你潜水泵抽水泵3V5v6v卧式小潜泵立式迷你泵",
+      "shop": "深圳市育松创达电子有限公司电子元件模块电子元器件",
+      "price": 2.15,
+      "info": "多规格",
+      "image": "/taobao/pump.jpg",
+      "originalImage": "https://img.alicdn.com/bao/uploaded/i3/2928723973/O1CN01x9mQlS1fDgA0ysdlU_!!2928723973.jpg_500x500q90",
+      "source": "https://tao.hooos.com/goods_GVR70qDH8tYk7x3N2eFYvXsQtJ-k5v00GfgKvKyXB3U6.html"
+    },
+    "ws2812b": {
+      "title": "LED圆形灯圈WS2812B内置5050RGB圆环5V伏天使眼光圈全彩恶魔之眼",
+      "shop": "星辰光电LED灯饰照明",
+      "price": 6.5,
+      "image": "/taobao/ws2812b.jpg",
+      "originalImage": "https://img.alicdn.com/bao/uploaded/i3/2905393489/O1CN01SMf6q51be0wtDT13L_!!2905393489.jpg_500x500q90",
+      "source": "https://tao.hooos.com/goods_PwKOra7F3t6a0mWVDeTvv2uPt6-4RDrrQF8PqWW4mKSY.html"
+    },
+    "tp4056": {
+      "title": "TP4056 1A锂电池充电板模块 Type-C USB接口充电保护二合一",
+      "shop": "深圳市优信电子科技有限公司",
+      "price": 0.98,
+      "image": "/taobao/tp4056.jpg",
+      "originalImage": "https://img.alicdn.com/bao/uploaded/i4/2658592015/O1CN01jmpe6V1QkuuCucsGj_!!2658592015.jpg_500x500q90",
+      "source": "https://tao.hooos.com/goods_rewkoy6hOtVe275MZ2s66wiqtZ-vz2ooBsApNJXwYWid.html"
+    },
+    "hc-sr04": {
+      "title": "HC-SR04超声波模块 HC-SR04超声波支持/51/STM32",
+      "shop": "深圳市育松电子元器件模块工具",
+      "price": 2.9,
+      "image": "/taobao/hc-sr04.jpg",
+      "originalImage": "https://img.alicdn.com/bao/uploaded/i4/44390641/O1CN01CgC4YJ1GbcQyfr6bq_!!44390641.png_500x500q90",
+      "source": "https://tao.hooos.com/goods_6gv8Wvyf8tGR6mOeRXuww3Fot3-QAnppRSWq4MdoIK.html"
+    },
+    "buzzer": {
+      "title": "【优信电子】5V蜂鸣器模块电磁式有源长声发声模块低电平触发",
+      "shop": "深圳市优信电子科技有限公司",
+      "price": 1.84,
+      "image": "/taobao/buzzer.jpg",
+      "originalImage": "https://img.alicdn.com/bao/uploaded/i2/2658592015/TB2moxxbRoHL1JjSZFwXXb6vpXa_!!2658592015.jpg_500x500q90",
+      "source": "https://tao.hooos.com/goods_58kWqg9UxtywWgRXaQc77nuMtV-9OgVVDu7VBbyvKPuX4.html"
+    },
+    "relay": {
+      "title": "1路5V12V24V继电器模块带光耦隔离支持高低电平触发一路继电器",
+      "shop": "深圳市博达电子科技",
+      "price": 2.6,
+      "info": "多规格",
+      "image": "/taobao/relay.jpg",
+      "originalImage": "https://img.alicdn.com/bao/uploaded/i3/3410451852/O1CN01vQTacj1PYGKP5yX6x_!!3410451852.jpg_500x500q90",
+      "source": "https://tao.hooos.com/goods_k0X6qxBCYtaYDKe75ruGGqiPtJ-4RDrrQF8KgVqG02HY.html"
+    },
+    "esp32-devkitc": {
+      "title": "ESP32-DevKitC开发板搭载WROOM-32D/U模块",
+      "shop": "深圳优信电子",
+      "price": 24.38,
+      "info": "多规格",
+      "image": "/taobao/esp32-devkitc.jpg",
+      "originalImage": "https://img.alicdn.com/bao/uploaded/i1/49873130/O1CN01mhBvpY1YzaVBmd1Gp_!!49873130.jpg_500x500q90",
+      "source": "https://tao.hooos.com/goods_z9d505WsetaV0w60J7FvdVCdt4-QAnppRSbnR7jeBRi4.html"
+    },
+    "esp32-wroom-board": {
+      "title": "ESP32开发板WROOM-32模块无线WiFi+蓝牙双核CPU物联网TYPE-C接口",
+      "shop": "勇泰发电子",
+      "price": 17.5,
+      "image": "/taobao/esp32-wroom-board.jpg",
+      "originalImage": "https://img.alicdn.com/bao/uploaded/i2/833400553/O1CN01OCuOUh1FxK3GPgRfI_!!833400553.jpg_500x500q90",
+      "source": "https://tao.hooos.com/goods_vkqWPWxsZt67PqpPdDFAPOi0te-nMYPPWFxKO6BMQMuA.html"
+    },
+    "esp32-s3-n8r8": {
+      "title": "微雪 ESP32 S3开发板 WROOM-1-N8R8模组 WiFi蓝牙支持ESP-IDF",
+      "shop": "萌蕉科技企业店",
+      "price": 52,
+      "image": "/taobao/esp32-s3-n8r8.jpg",
+      "originalImage": "https://img.alicdn.com/bao/uploaded/i4/2220400330121/O1CN01i9h8kT1ClT3xrZDMn_!!2220400330121.jpg_500x500q90",
+      "source": "https://tao.hooos.com/goods_BwoqvqqH6t85QB2QDaCpMOUrte-d8ZBBDF0Z4nePDnty.html"
+    },
+    "dht22": {
+      "title": "DHT22高精度单总线数字温湿度传感器模块AM2302温度湿度检测板",
+      "shop": "电子爱好者之家元器件电子元器件套件元件",
+      "price": 6.5,
+      "image": "/taobao/dht22.jpg",
+      "originalImage": "https://img.alicdn.com/bao/uploaded/i2/12762090/O1CN01xNsYwF1RJGVruN9s5_!!12762090.jpg_500x500q90",
+      "source": "https://tao.hooos.com/goods_7A5zQx4U4t53Rr9ZeQcnzgtMtV-DokRR8IP63YaVmpSq.html"
+    },
+    "bme280": {
+      "title": "BME280 3.3V 5V高精度大气压强气压传感器模块高度计",
+      "shop": "广仲方商贸",
+      "price": 27.2,
+      "image": "/taobao/bme280.jpg",
+      "originalImage": "https://img.alicdn.com/bao/uploaded/i3/2220397149550/O1CN01ZZ9QQD1mJpGdTY3RA_!!4611686018427386166-0-item_pic.jpg_500x500q90",
+      "source": "https://tao.hooos.com/goods_q2R7DGKu2t4O2586y3uggwHWt0-VeR99wcQrOkzBn5sJ.html"
+    },
+    "esp32-s3-zero": {
+      "title": "微雪 ESP32-S3-Zero迷你开发板 240MHz双核处理器支持Wi-Fi和蓝牙",
+      "shop": "大菠萝电子连锁商城",
+      "price": 29,
+      "image": "/taobao/esp32-s3-zero.jpg",
+      "originalImage": "https://img.alicdn.com/bao/uploaded/i3/2566773369/O1CN01uqQQOy1al3T4XLs4L_!!2566773369.jpg_500x500q90",
+      "source": "https://tao.hooos.com/goods_Xo50WAvCGtXa5AgG0vCVYpHBtg-OpRwwaFZobjGymxuz.html"
+    },
+    "uno-r3": {
+      "title": "ATmega328P UNO R3开发板_CH340改进版单片机微控制器开发板模块",
+      "shop": "深圳市优信电子科技有限公司",
+      "price": 14.43,
+      "image": "/taobao/uno-r3.jpg",
+      "originalImage": "https://img.alicdn.com/bao/uploaded/i1/2658592015/O1CN01LAv11S1Qkv7laY1Yw_!!2658592015.jpg_500x500q90",
+      "source": "https://tao.hooos.com/goods_vorxJOKfZt67PqpMRkhAP4t0te-7QGWW2swdyWwdNdi0.html"
+    },
+    "nema17": {
+      "title": "42步进电机 42BYGH40S两相四线40高度雕刻机 0.4N 3D打印机马达",
+      "shop": "禹广英商贸",
+      "price": 54.9,
+      "image": "/taobao/nema17.jpg",
+      "originalImage": "https://img.alicdn.com/bao/uploaded/i3/2220577868126/O1CN015DAiGn29ilfA5wgEu_!!0-item_pic.jpg_500x500q90",
+      "source": "https://tao.hooos.com/goods_MkPPjdXcKtXeOpRZymSVVbtQtA-zzQnnasBB5g3koGUO.html"
+    },
+    "esp32-cam": {
+      "title": "ESP32-CAM开发板带OV2640/OV3660摄像头带烧录座 WIFI蓝牙一体",
+      "shop": "独具匠心之家",
+      "price": 43.2,
+      "info": "多规格",
+      "image": "/taobao/esp32-cam.jpg",
+      "originalImage": "https://img.alicdn.com/bao/uploaded/i4/795477101/O1CN01C3PRRdR4JqB2R3rs_!!4611686018427380845-0-item_pic.jpg_500x500q90",
+      "source": "https://tao.hooos.com/goods_NP0GwgZf5tG6DJpG7yUxxbTRtB-VeR99wcpd4odbYZTn.html"
+    },
+    "ttp223-module": {
+      "title": "TTP223触摸按键模块 223B电容式感应开关板可设置自锁/点动模式",
+      "shop": "电子爱好者之家元器件电子元器件套件元件",
+      "price": 1,
+      "image": "/taobao/ttp223-module.jpg",
+      "originalImage": "https://img.alicdn.com/bao/uploaded/i1/12762090/O1CN01xXbCme1RJGsOjg0uB_!!12762090.jpg_500x500q90",
+      "source": "https://tao.hooos.com/goods_WxpYyOZTot2BbYm38QHar0FQta-zzQnnasB3gp3qnjsK.html"
+    },
+    "hinge-m3": {
+      "title": "迷你小型一字轴YS-M3圆柱型医疗仪器设备任意停360度旋转阻尼转轴",
+      "shop": "CFY晨丰毅阻尼转轴源头定制厂家",
+      "price": 11,
+      "image": "/taobao/hinge-m3.jpg",
+      "originalImage": "https://img.alicdn.com/bao/uploaded/i4/1065117087/O1CN016SoSIo22Du4PTaDAU_!!1065117087.jpg_500x500q90",
+      "source": "https://tao.hooos.com/goods_rBnMqw7SOtVe27DA42s6O8uqtZ-63XvvVc6wGDQAvMhz.html"
+    },
+    "smbj5": {
+      "title": "原装正品贴片 SMBJ5.0A DO-214AA TVS瞬变抑制二极管单向 10只",
+      "shop": "深圳市优信电子科技有限公司",
+      "price": 3.23,
+      "info": "10 只装 · 仅 TVS",
+      "image": "/taobao/smbj5.jpg",
+      "originalImage": "https://img.alicdn.com/bao/uploaded/i4/2658592015/TB1h2M.XNWYBuNjy1zkXXXGGpXa_!!0-item_pic.jpg_500x500q90",
+      "source": "https://tao.hooos.com/goods_QbQZVbbHQtB0VMoNZZtXy7UatQ-RWRNNzu2NMrR54ocx.html"
+    },
+    "usb-c-sealed": {
+      "title": "TYPE-C 2P防水母座带引线焊线式USB带固定螺丝孔双面充电插座",
+      "shop": "深圳市兴晟微电子有限公司",
+      "price": 0.34,
+      "info": "2P 母座",
+      "image": "/taobao/usb-c-sealed.jpg",
+      "originalImage": "https://img.alicdn.com/bao/uploaded/i4/2212707621454/O1CN01bl0ZXM1MbyhAyQz8j_!!2212707621454.jpg_500x500q90",
+      "source": "https://tao.hooos.com/goods_KnpJW7oS3toVx9PDq0SmzquJtW-7QGWW2sw8bgWqQvte.html"
+    },
+    "usb-cc": {
+      "title": "PD60W双头Type C尼龙编织快充充充电数据线适用苹果三星华为乐视手机平板双头USB-C快充线加长1米2米3米",
+      "shop": "鑫亿数码配件",
+      "price": 6,
+      "info": "多规格",
+      "image": "/taobao/usb-cc.jpg",
+      "originalImage": "https://img.alicdn.com/bao/uploaded/i2/2962931627/O1CN01iyUJ8f1NtDVa75wuj_!!2962931627.jpg_500x500q90",
+      "source": "https://tao.hooos.com/goods_pPgXJr5hxt6pO2P6ZafeZyUptm-rkOPPMub7ZpV4nDTy.html"
+    },
+    "esp32-c3-devkitm": {
+      "title": "ESP32-C3开发板双Type-C Wifi蓝牙BLE5.0DevKitM-1核心板ESP32C3",
+      "shop": "Anasweeney模块批发",
+      "price": 14.5,
+      "image": "/taobao/esp32-c3-devkitm.jpg",
+      "originalImage": "https://img.alicdn.com/bao/uploaded/i4/3367377229/O1CN01YxBsRw23GwBFPqDLW_!!3367377229.jpg_500x500q90",
+      "source": "https://tao.hooos.com/goods_xxXrgqAuktqaPKo75ZcQ60cAt9-jdZqqnCXzX2w9owH8.html"
+    },
+    "d1-mini": {
+      "title": "WeMos D1 Mini开发板 ESP8266单片机Wi-Fi无线智能物联网 Arduino",
+      "shop": "麦德斯电子",
+      "price": 10.3,
+      "image": "/taobao/d1-mini.jpg",
+      "originalImage": "https://img.alicdn.com/bao/uploaded/i1/684818724/O1CN018xAQ2m2EJe80B58wY_!!684818724.jpg_500x500q90",
+      "source": "https://tao.hooos.com/goods_Z2jrg3F6tPDbxp2aviBBqhVt6-DokRR8IPO3b9Yq6h6.html"
+    },
+    "nodemcu": {
+      "title": "ESP8266串口wifi模块NodeMCU Lua V3物联网开发板TYPE-C接口CH340",
+      "shop": "Anasweeney模块批发",
+      "price": 11,
+      "image": "/taobao/nodemcu.jpg",
+      "originalImage": "https://img.alicdn.com/bao/uploaded/i4/3367377229/O1CN0186Eo1r23Gw0W07Zw2_!!3367377229.jpg_500x500q90",
+      "source": "https://tao.hooos.com/goods_2jKqW2PSotgVbPvQMnCaa3TDtD-OpRwwaFZwKKRJNDsNd.html"
+    },
+    "st7789": {
+      "title": "1.3寸彩色液晶屏TFT显示屏st7789模块ips高清显示器 SPI接口 7针",
+      "shop": "电子爱好者之家元器件电子元器件套件元件",
+      "price": 18,
+      "image": "/taobao/st7789.jpg",
+      "originalImage": "https://img.alicdn.com/bao/uploaded/i4/12762090/O1CN01lJMxAl1RJGj0RlNVU_!!12762090.jpg_500x500q90",
+      "source": "https://tao.hooos.com/goods_J6jZrObcRtqr3oyG0wUXX8Uvta-OpRwwaFZRNrKPwZtN.html"
+    }
+  }
+}

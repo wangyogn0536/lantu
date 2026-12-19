@@ -1,0 +1,60 @@
+html:has(.refine-dialog[open]) {overflow:hidden}
+.refine-dialog {
+  width:min(672px,100vw - 32px);max-width:none;max-height:none;padding:0;
+  color:var(--ink);border:1px solid #dedfe1;border-radius:20px;
+  box-shadow:0 16px 64px #27466117;background:#fff
+}
+.refine-dialog::backdrop {background:#f8fbffce;backdrop-filter:blur(6px)}
+.refine-dialog form {display:flex;flex-direction:column;max-height:calc(100dvh - 36px)}
+.refine-dialog .modal-heading {padding:15px 16px 7px 22px}
+.refine-dialog .modal-heading h2 {font-size:18px;font-weight:650}
+.refine-dialog .modal-heading button {color:#666;border-radius:8px}
+.refine-dialog .modal-heading button:hover {background:#f4f5f6}
+.refine-content {overflow:auto;padding:0 22px 20px;overscroll-behavior:contain;scrollbar-width:thin}
+.refine-summary {font-size:13px;color:#61656a;line-height:1.7;overflow-wrap:anywhere}
+.refine-summary strong {color:#226fbb;margin-right:9px;font-weight:600;white-space:nowrap}
+.refine-content fieldset {padding:0;margin:19px 0 0;border:0;min-width:0}
+.refine-content legend {padding:0;margin-bottom:8px;max-width:100%;font-weight:550;overflow-wrap:anywhere}
+.refine-content legend span {color:#80868e;margin-right:4px;font-weight:400}
+.refine-options {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.refine-options label {cursor:pointer;position:relative}
+.refine-options label>span {
+  display:flex;align-items:center;justify-content:space-between;gap:5px;
+  padding:8px 12px;font-size:13px;line-height:1.45;min-height:37px;height:100%;
+  border:1px solid #dfe1e4;border-radius:13px;color:#505359;overflow-wrap:anywhere
+}
+.refine-options label:last-child>span {color:#777}
+.refine-options label:hover input:enabled+span {border-color:#8bbcf2;background:#f7fbff}
+.refine-options label input:checked+span {border-color:#569fee;color:#155fa8;background:#edf6ff}
+.refine-options input:focus-visible+span {outline:2px solid #1878d5;outline-offset:2px}
+.refine-options input:disabled+span {cursor:default}
+.refine-custom {
+  width:100%;margin-top:8px;padding:9px 12px;border:1px solid #cdced1;border-radius:11px;
+  background:white;font-size:13px;scroll-margin:10px
+}
+.refine-custom:focus {border-color:#408eeb;box-shadow:0 0 0 3px #6fb2fd30;outline:none}
+.refine-custom[aria-invalid=true] {border-color:#b13826}
+.refine-footer {
+  display:grid;grid-template-columns:1fr 1fr;gap:10px 12px;align-items:center;
+  border-top:1px solid var(--line);margin:0 22px;padding:12px 0 17px;color:#696e75;font-size:12px
+}
+.refine-footer p {grid-column:1 / -1}
+.refine-dialog .refine-error {color:#ab3023;font-size:13px}
+.refine-content .refine-error {margin-top:6px}
+.refine-footer button {height:38px;font-size:13px;font-weight:650;border:1px solid #dfe1e4;border-radius:14px}
+.refine-footer button:hover {background:#f7f8f9}
+.refine-footer .refine-submit,.refine-footer .refine-submit:hover {background:var(--blue);border-color:transparent;color:#0b213a}
+.refine-footer .generating {padding:0;background:none;flex-wrap:wrap;gap:5px}
+@media (max-width:540px) {
+  .refine-dialog {width:calc(100vw - 20px);border-radius:16px}
+  .refine-dialog form {max-height:calc(100dvh - 24px)}
+  .refine-dialog .modal-heading {padding:10px 9px 6px 15px}
+  .refine-content {padding:0 15px 15px}
+  .refine-content fieldset {margin-top:16px}
+  .refine-options label>span {padding:8px 9px;min-height:42px;border-radius:11px}
+  .refine-custom {font-size:16px}
+  .refine-footer {margin:0 15px;padding:10px 0 14px}
+  .refine-footer button {height:42px}
+  .refine-footer .generating {grid-column:1/-1}
+  .refine-footer .generating+button {grid-column:1/-1}
+}

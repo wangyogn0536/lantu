@@ -1,0 +1,134 @@
+.workspace .mech-layout {grid-template-columns:minmax(0,1fr) clamp(248px,21.6vw,374px);color:#494e52}
+.mech-stage {min-height:0;min-width:0;position:relative;overflow:hidden;background:#f3f4f5;isolation:isolate;container-type:inline-size}
+.assembly-surface {position:absolute;inset:0;touch-action:none;cursor:grab}
+.assembly-surface:active {cursor:grabbing}
+.assembly-surface svg,.assembly-surface canvas {display:block;max-width:none}
+.mech-dimensions {
+  position:absolute;right:16px;top:62px;pointer-events:none;color:#5b6370;font-size:11px;
+  padding:4px 7px;border-radius:6px;background:#ffffffd9;font-variant-numeric:tabular-nums
+}
+.part-callouts,.part-callout {position:absolute;inset:0;pointer-events:none}
+.part-callouts {isolation:isolate}
+.part-callout.active {z-index:1}
+.part-callout polyline {fill:none;stroke:var(--marker);stroke-width:1;opacity:.76}
+.part-callout circle {fill:var(--marker);stroke:white;stroke-width:1}
+.part-callout.active polyline {stroke-width:1.8;opacity:1}
+.workspace .part-callout button {
+  pointer-events:auto;position:absolute;background:#fffffff2;border:1px solid #d6dee6;
+  padding:0 7px;border-radius:6px;height:23px;gap:6px;max-width:var(--room);
+  color:#2c3742;box-shadow:0 1px 3px #2432400a;font-size:12px
+}
+.part-callout .on-left {transform:translate(max(-100%,0px - var(--room)),-50%)}
+.part-callout .on-right {transform:translate(min(0px,var(--room) - 100%),-50%)}
+.workspace .part-callout.active button,.workspace .part-callout button:focus-visible {max-width:min(62cqw,270px)}
+.part-callout button span {white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.part-callout button b,.tree-number {font:600 11px/1.2 ui-monospace,monospace}
+.part-callout button b {color:color-mix(in srgb,var(--marker) 78%,#16283b)}
+.tree-number {color:#697788;margin-right:6px}
+.workspace .part-callout.compact button {height:20px;font-size:11px;padding:0 4px;gap:3px}
+.part-callout.compact b {font-size:10px}
+.workspace .part-callout.active button[aria-pressed] {background:#fff5e9;border-color:#ed9c56;color:#8b3b07}
+.mech-stage .label-switch,.callout-pages {
+  position:absolute;right:14px;top:61px;border-radius:10px;padding:0 9px;min-height:30px;
+  font-size:12px;background:white;border:1px solid #d8e0e8;box-shadow:0 2px 8px #27384e0a
+}
+.mech-stage .label-switch[aria-pressed=true] {border-color:#abceee}
+.callout-pages {
+  display:flex;align-items:center;right:108px;padding:0;pointer-events:auto;
+  color:#495765;font-variant-numeric:tabular-nums
+}
+.callout-pages button {justify-content:center;width:24px;height:28px;font-size:18px}
+@container (max-width:495px) {
+  .mech-stage .label-switch {right:8px;top:56px}
+  .callout-pages {right:100px;top:56px}
+}
+.mech-top,.mech-bottom,.mech-corner {position:absolute;left:16px;right:16px;display:flex;align-items:center;gap:9px;pointer-events:none}
+.mech-top {top:14px}
+.mech-bottom {bottom:36px;justify-content:center}
+.mech-corner {top:61px;right:auto;align-items:stretch;flex-direction:column;gap:6px}
+.mech-tools,.mech-corner button,.mech-top .mech-add,.explode-bar,.mech-bottom>button,.mech-alert,.mech-status {
+  border:1px solid #dfe2e5;background:#fff;box-shadow:0 3px 12px #2637470e;border-radius:12px;
+  min-height:33px;font-size:12px;pointer-events:auto
+}
+.mech-tools,.explode-bar {display:flex;align-items:center;padding:2px;gap:2px}
+.workspace .mech-tools button,.workspace .mech-bottom>button,.workspace .explode-bar button {
+  justify-content:center;width:30px;height:30px;border-radius:9px;font-size:16px
+}
+.workspace .mech-tools button:not(:disabled):hover,.mech-bottom>button:hover {background:#f1f5fa}
+.mech-layout button[aria-pressed=true]:not(.mech-name,.mech-legend button) {color:#115ca6;background:#deedff}
+.mech-stage .mech-add,.mech-corner button {padding:0 13px;justify-content:center;font-weight:600}
+.mech-stage .mech-add,.mech-corner .make-cad {background:#ff8345;color:#311500;border-color:#fc803d}
+.mech-stage .mech-add {margin-left:auto}
+.mech-corner button {font-weight:500}
+.mech-corner svg,.mech-top .mech-add svg {font-size:15px}
+.mech-stage .explode-bar {gap:7px;padding-left:9px;white-space:nowrap;min-height:36px}
+.explode-bar input {accent-color:#257acb;width:clamp(62px,17cqw,170px);cursor:pointer}
+.explode-bar output {min-width:32px;text-align:center;font-variant-numeric:tabular-nums}
+.mech-hint {position:absolute;bottom:9px;width:100%;text-align:center;font-size:11px;color:#555e68;text-shadow:0 1px 2px white;pointer-events:none;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.mech-stage .mech-status,.mech-stage .mech-alert {position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);padding:8px 14px}
+.mech-stage .mech-alert {top:23%;max-width:90%;color:#a43721;white-space:normal;z-index:1}
+.mech-list {border-left:1px solid var(--line);background:white;display:flex;flex-direction:column;min-height:0;min-width:0;font-size:12px}
+.mech-list>header,.mech-detail>div {display:flex;align-items:center;gap:8px}
+.mech-list>header {padding:8px 9px 8px 14px;border-bottom:1px solid var(--line);min-height:42px}
+.mech-list>header span {color:#737b82;margin-left:auto;font-size:11px;font-weight:600}
+.mech-list button:not(.mech-name,.mech-loose) {justify-content:center;flex:none;min-height:26px;min-width:22px;border-radius:5px}
+.mech-list button:hover:not(:disabled) {background:#172b3a09}
+.mech-list .mech-loose {padding:6px 13px;color:#845414;background:#fff5d9;font-size:11px}
+.assembly-tree {flex:1;min-height:104px;overflow:auto;scrollbar-width:thin;padding-block:5px;overscroll-behavior:contain}
+.mech-row {display:flex;align-items:center;padding-right:6px;min-height:29px;color:#444b53}
+.mech-row.picked {color:#0a62be;background:#e7f2ff}
+.mech-row.muted {opacity:.5}
+.mech-row .tree-stem {min-width:22px;text-align:center;color:#b1bbc4}
+.mech-row button[aria-expanded=true] svg {transform:rotate(90deg)}
+.workspace .mech-name {display:block;min-width:0;flex:1;padding:5px 6px;text-align:left;text-overflow:ellipsis;overflow:hidden}
+.mech-row>button:last-child {color:#b4bdc4}
+.mech-detail {font-size:12px;padding:8px 12px 10px;border-top:1px solid var(--line);background:#f8fafc}
+.mech-detail strong {margin-right:auto;color:#1e2831}
+.mech-detail p {margin:3px 0;color:#586574}
+.mech-coords {margin-top:8px}
+.mech-coords label {flex:1;display:flex;align-items:center;min-width:0;gap:4px;font-size:11px}
+.mech-coords input {min-width:0;width:100%;padding:5px 3px;border:1px solid #d8dfe5;background:white;border-radius:5px;appearance:textfield}
+.mech-coords input::-webkit-inner-spin-button {appearance:none}
+.mech-legend {display:flex;flex-wrap:wrap;gap:0 11px;border-top:1px solid var(--line);padding:7px 13px}
+.mech-legend button {font-weight:550;font-size:11px}
+.mech-legend button[aria-pressed=false] {text-decoration:line-through;opacity:.55}
+.mech-notes {border-top:1px solid var(--line);padding:9px 13px;overflow:auto;max-height:25%;color:#656b73}
+.mech-notes summary {cursor:pointer}
+.mech-notes ul {padding-left:16px}
+.mech-dialog {width:min(420px,94vw);font-size:13px;max-height:92dvh}
+.mech-dialog label,.mech-dialog legend {font-size:12px;color:#50565e;display:block}
+.mech-dialog label {margin-top:9px;min-width:0}
+.mech-dialog fieldset {padding:0;border:0;margin:12px 0 0}
+.mech-dialog fieldset label {margin:3px 0 0}
+.mech-dialog fieldset legend {font-weight:600}
+.mech-dialog :is(input,select) {background:#fff;border:1px solid #cdd5dd;border-radius:8px;font:inherit;font-size:13px;min-height:35px;padding:0 8px;width:100%;display:block;min-width:0;margin-top:4px}
+.mech-fields {display:flex;gap:10px}
+.mech-fields label {flex:1}
+.mech-dialog p {margin-top:14px;font-size:12px}
+.mech-dialog .mech-submit {display:flex;align-items:center;justify-content:center;gap:5px;background:#ff8345;color:#311500;font-weight:600;border-radius:11px;height:39px;width:100%;margin-top:16px}
+.mech-dialog p[role=alert] {color:#a62821}
+.cad-items {max-height:30dvh;overflow:auto;border-block:1px solid #ddd}
+.cad-items div {display:flex;gap:10px;justify-content:space-between;font-size:12px;padding:6px}
+.cad-items span {color:#676c78;white-space:nowrap}
+.image-panel {width:min(1100px,96vw);height:min(840px,94dvh);max-width:none;max-height:none;border:none;border-radius:16px;padding:0}
+.image-panel::backdrop {background:#14243580}
+.image-panel .structure-viewer {height:100%;min-height:0}
+.image-panel>button {display:grid;place-items:center;position:absolute;right:12px;top:14px;width:30px;height:30px;z-index:3}
+.image-panel nav {padding-inline:8px 44px}
+html:has(.mech-dialog[open],.image-panel[open]) {overflow:hidden}
+@container (max-width:495px) {
+  .mech-dimensions {right:8px;max-width:calc(100% - 130px);font-size:10px;text-align:right}
+  .mech-top,.mech-corner,.mech-bottom {left:7px;gap:4px}
+  .mech-top,.mech-bottom {right:7px}
+  .mech-corner {top:56px}
+  .mech-corner button {padding:0 8px;min-height:30px;font-size:11px}
+  .mech-top .mech-add {padding-inline:9px}
+  .mech-stage .explode-bar {gap:3px;padding-left:5px}
+  .mech-hint {font-size:10px}
+  .mech-tools button,.mech-bottom>button {width:26px}
+}
+@media(max-width:790px) {
+  .mech-layout .mech-stage {height:clamp(448px,64dvh,620px)}
+  .mech-layout .mech-list {border:0;border-top:1px solid var(--line);height:510px}
+  .mech-dialog :is(input,select) {font-size:16px}
+}

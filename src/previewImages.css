@@ -1,0 +1,39 @@
+.overview-picture .design-preview {position:relative}
+.preview-expand {
+  position:absolute;right:10px;bottom:10px;display:grid;place-items:center;
+  width:31px;height:31px;border-radius:9px;color:#283744;background:#ffffffeb;box-shadow:0 1px 6px #141d3021
+}
+.overview-picture figcaption {flex-wrap:wrap}
+.preview-versions {display:flex;gap:8px;overflow-x:auto;scrollbar-width:thin;padding:3px 1px;margin-top:9px}
+.preview-versions button {
+  flex:none;padding:4px 9px 4px 4px;gap:7px;border-radius:10px;font-size:12px;line-height:1.4;
+  color:#5a6270;background:#fff;border:1px solid #dfe3e9
+}
+.preview-versions button[aria-pressed=true] {background:#eff6ff;border-color:#579ce9;color:#135d9f;font-weight:600}
+.preview-versions button:focus-visible {outline-offset:0}
+.preview-versions img {width:54px;aspect-ratio:7/4;border-radius:6px;object-fit:cover}
+.preview-lightbox {
+  border:0;border-radius:16px;padding:0;max-width:none;max-height:none;
+  width:min(94vw,1480px);height:min(92dvh,65vw + 110px);color:#22303c;background:white;
+  box-shadow:0 14px 70px #121b2a40;overflow:hidden
+}
+.preview-lightbox[open] {display:flex;flex-direction:column}
+.preview-lightbox::backdrop {background:#0c1524ac;backdrop-filter:blur(6px)}
+html:has(.preview-lightbox[open]) {overflow:hidden}
+.preview-fullbar,.preview-switch {padding:8px 13px;display:flex;align-items:center;gap:6px;font-size:13px;flex:none}
+.preview-fullbar strong {font-size:14px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.preview-fullbar span {margin-right:auto;white-space:nowrap;color:#667483}
+.preview-fullbar :is(a,button),.preview-switch button {
+  flex:none;display:grid;place-items:center;width:35px;height:35px;border-radius:9px;background:#f2f5f8
+}
+.preview-switch {justify-content:center;gap:20px;font-variant-numeric:tabular-nums}
+.preview-fullbody {overflow:auto;flex:1;min-height:0;overscroll-behavior:contain;background:#f4f5f6}
+.preview-fullbody>button {display:block;width:100%;height:100%;cursor:zoom-in}
+.preview-fullbody>button>:is(img,.product-view) {width:100%;height:100%;object-fit:contain}
+.preview-fullbody.enlarged>button {width:200%;height:200%;cursor:zoom-out}
+@media(max-width:640px) {
+  .preview-lightbox {width:97vw;border-radius:13px;height:min(92dvh,76vw + 110px)}
+  .preview-fullbar {padding:8px;gap:5px;font-size:12px}
+  .preview-fullbar strong {font-size:13px}
+  .preview-fullbody.enlarged>button {width:280%;height:185%}
+}
